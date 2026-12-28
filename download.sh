@@ -107,7 +107,7 @@ rm -f "$TARBALL"
 echo "Done: $MPV_DIR"
 
 #libdovi
-LIBDOVI_VERSION="3.4.0"
+LIBDOVI_VERSION="3.5.0"
 LIBDOVI_TARBALL="$VENDOR_DIR/libdovi-${LIBDOVI_VERSION}.tar.gz"
 LIBDOVI_DIR="$VENDOR_DIR/libdovi"
 LIBDOVI_SRC_URL="https://github.com/quietvoid/dovi_tool/archive/refs/tags/libdovi-${LIBDOVI_VERSION}.tar.gz"
